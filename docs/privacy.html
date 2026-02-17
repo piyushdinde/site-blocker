@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Site Blocker</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #1a1a2e;
+      color: #eee;
+      min-height: 100vh;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 20px 24px;
+    }
+
+    nav .logo {
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    nav .logo span { color: #e94560; }
+
+    .content {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 36px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+      margin-top: 32px;
+      margin-bottom: 12px;
+    }
+
+    p, li {
+      font-size: 15px;
+      color: #bbb;
+      line-height: 1.7;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      padding-left: 24px;
+      margin-bottom: 12px;
+    }
+
+    a { color: #e94560; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px;
+      border-top: 1px solid #2a2a4a;
+      font-size: 13px;
+      color: #666;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="logo" href="index.html">Site <span>Blocker</span></a>
+  </nav>
+
+  <div class="content">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: February 17, 2026</p>
+
+    <h2>Overview</h2>
+    <p>Site Blocker is designed with privacy as a core principle. We do not collect, store, transmit, or share any user data whatsoever. The extension operates entirely within your browser.</p>
+
+    <h2>Data Collection</h2>
+    <p>Site Blocker collects <strong>no data</strong>. Specifically:</p>
+    <ul>
+      <li>No personal information is collected</li>
+      <li>No browsing history is recorded or transmitted</li>
+      <li>No analytics or tracking scripts are used</li>
+      <li>No cookies are set by the extension</li>
+      <li>No network requests are made to any external server</li>
+    </ul>
+
+    <h2>Data Storage</h2>
+    <p>The only data stored by Site Blocker is:</p>
+    <ul>
+      <li><strong>Your blocked sites list</strong> — stored locally in your browser using Chrome's <code>chrome.storage.local</code> API</li>
+      <li><strong>Daily block counter</strong> — a simple count of how many times you were redirected today, stored locally and reset each day</li>
+    </ul>
+    <p>This data never leaves your device. It is not synced to any server or cloud service.</p>
+
+    <h2>Permissions</h2>
+    <p>Site Blocker requires the following Chrome permissions:</p>
+    <ul>
+      <li><strong>storage</strong> — to save your blocked sites list locally in the browser</li>
+      <li><strong>declarativeNetRequest</strong> — to register URL blocking rules with Chrome's network layer</li>
+      <li><strong>activeTab</strong> — to read the current tab's URL when you open the popup</li>
+      <li><strong>tabs</strong> — to redirect the current tab to the blocked page when you block a site</li>
+      <li><strong>host_permissions (all URLs)</strong> — required by declarativeNetRequest to match and block any domain you choose</li>
+    </ul>
+
+    <h2>Third Parties</h2>
+    <p>Site Blocker does not use any third-party services, libraries, SDKs, or APIs. There are zero external dependencies.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>If this privacy policy is updated, the changes will be posted on this page with an updated date. The extension will continue to operate with the same privacy-first principles.</p>
+
+    <h2>Contact</h2>
+    <p>If you have questions about this privacy policy, you can reach out at <a href="mailto:pd281994@gmail.com">pd281994@gmail.com</a>.</p>
+  </div>
+
+  <footer>
+    &copy; 2025 Site Blocker &middot; <a href="index.html">Home</a>
+  </footer>
+</body>
+</html>

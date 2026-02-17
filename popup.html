@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self';">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Site Blocker</h1>
+
+    <!-- Current site quick-block -->
+    <div id="current-site" class="current-site hidden">
+      <p class="current-label">Current site</p>
+      <p id="current-domain" class="current-domain"></p>
+      <button id="toggle-block-btn" class="toggle-btn"></button>
+    </div>
+    <div id="current-na" class="current-na hidden">
+      <p class="muted">Open a website to block it from here.</p>
+    </div>
+
+    <hr class="divider" />
+
+    <!-- Manual add -->
+    <form id="add-form">
+      <input
+        id="site-input"
+        type="text"
+        placeholder="e.g. facebook.com"
+        autocomplete="off"
+        spellcheck="false"
+        required
+      />
+      <button type="submit" id="add-btn">Block</button>
+    </form>
+    <p id="error-msg" class="error hidden"></p>
+
+    <!-- Blocked list -->
+    <p class="section-title">Blocked sites</p>
+    <ul id="site-list"></ul>
+    <p id="empty-msg" class="muted">No sites blocked yet.</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

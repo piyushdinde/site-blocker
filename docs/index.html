@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Blocker - Block Distracting Websites</title>
+  <meta name="description" content="A free Chrome extension that blocks distracting websites with no limits. Stay focused and productive.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #1a1a2e;
+      color: #eee;
+      min-height: 100vh;
+    }
+
+    /* ---- nav ---- */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 24px;
+    }
+
+    nav .logo {
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    nav .logo span { color: #e94560; }
+
+    nav a {
+      color: #888;
+      text-decoration: none;
+      font-size: 14px;
+      margin-left: 24px;
+      transition: color 0.2s;
+    }
+
+    nav a:hover { color: #fff; }
+
+    /* ---- hero ---- */
+    .hero {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 80px 24px 60px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    .hero h1 span { color: #e94560; }
+
+    .hero p {
+      font-size: 18px;
+      color: #999;
+      max-width: 560px;
+      margin: 0 auto 36px;
+      line-height: 1.6;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      padding: 14px 36px;
+      background: #e94560;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .cta-btn:hover { background: #c73650; }
+
+    .badge {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 13px;
+      color: #53bf9d;
+      font-weight: 600;
+    }
+
+    /* ---- features ---- */
+    .features {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .feature-card {
+      background: #16213e;
+      border-radius: 12px;
+      padding: 28px;
+    }
+
+    .feature-card .icon {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .feature-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .feature-card p {
+      font-size: 14px;
+      color: #999;
+      line-height: 1.5;
+    }
+
+    /* ---- how it works ---- */
+    .how-it-works {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+      text-align: center;
+    }
+
+    .how-it-works h2 {
+      font-size: 32px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 40px;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 32px;
+      text-align: center;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #e94560;
+      color: #fff;
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .steps h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .steps p {
+      font-size: 14px;
+      color: #999;
+      line-height: 1.5;
+    }
+
+    /* ---- footer ---- */
+    footer {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+      border-top: 1px solid #2a2a4a;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: #666;
+    }
+
+    footer a {
+      color: #888;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    footer a:hover { color: #fff; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 32px; }
+      .hero p { font-size: 16px; }
+      footer { flex-direction: column; gap: 12px; text-align: center; }
+      footer a { margin-left: 0; margin-right: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">Site <span>Blocker</span></div>
+    <div>
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Block distractions.<br>Stay <span>focused</span>.</h1>
+    <p>A free, lightweight Chrome extension that blocks distracting websites instantly. No limits, no ads, no data collection.</p>
+    <a class="cta-btn" href="#" id="install-link">Add to Chrome - It's Free</a>
+    <br>
+    <span class="badge">No sign-up required</span>
+  </section>
+
+  <section class="features" id="features">
+    <div class="feature-card">
+      <div class="icon">&#9889;</div>
+      <h3>Instant Blocking</h3>
+      <p>Sites are blocked at the network level before the page even starts loading. Zero lag, zero workarounds.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">&#9854;</div>
+      <h3>No Limits</h3>
+      <p>Block as many sites as you want. No 3-site cap, no premium plan required. Completely free.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">&#128274;</div>
+      <h3>100% Private</h3>
+      <p>Everything stays on your device. No accounts, no servers, no analytics. Your data never leaves your browser.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">&#128200;</div>
+      <h3>Block Counter</h3>
+      <p>See how many times you've been redirected today. A gentle reminder of habits you're breaking.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">&#128171;</div>
+      <h3>One-Click Block</h3>
+      <p>Visit a distracting site, click the extension icon, and block it instantly. That's it.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">&#129520;</div>
+      <h3>Lightweight</h3>
+      <p>Under 10KB total. No background processes running, no battery drain, no performance impact.</p>
+    </div>
+  </section>
+
+  <section class="how-it-works" id="how-it-works">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div>
+        <div class="step-num">1</div>
+        <h3>Install</h3>
+        <p>Add Site Blocker to Chrome from the Web Store. Takes 2 seconds.</p>
+      </div>
+      <div>
+        <div class="step-num">2</div>
+        <h3>Block Sites</h3>
+        <p>Click the icon and block the current site, or type any domain manually.</p>
+      </div>
+      <div>
+        <div class="step-num">3</div>
+        <h3>Stay Focused</h3>
+        <p>Blocked sites are instantly redirected. Get back to what matters.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>&copy; 2025 Site Blocker</span>
+    <div>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:pd281994@gmail.com">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
